@@ -1,0 +1,199 @@
+{
+  "branch": "arc_qwen_reference",
+  "dataset": {
+    "challenges_path": "/Users/yaroslav/Documents/Kaggle/ARC_Prize_2026/data/competition_data/arc-prize-2026-arc-agi-2/arc-agi_evaluation_challenges.json",
+    "preview": [
+      {
+        "task_id": "0934a4d8",
+        "test_examples": 1,
+        "test_input_shapes": [
+          [
+            30,
+            30
+          ]
+        ],
+        "train_examples": 4,
+        "train_input_shapes": [
+          [
+            30,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            30,
+            30
+          ]
+        ],
+        "train_output_shapes": [
+          [
+            9,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "task_id": "135a2760",
+        "test_examples": 1,
+        "test_input_shapes": [
+          [
+            29,
+            29
+          ]
+        ],
+        "train_examples": 2,
+        "train_input_shapes": [
+          [
+            5,
+            13
+          ],
+          [
+            21,
+            22
+          ]
+        ],
+        "train_output_shapes": [
+          [
+            5,
+            13
+          ],
+          [
+            21,
+            22
+          ]
+        ]
+      },
+      {
+        "task_id": "136b0064",
+        "test_examples": 1,
+        "test_input_shapes": [
+          [
+            19,
+            15
+          ]
+        ],
+        "train_examples": 3,
+        "train_input_shapes": [
+          [
+            15,
+            15
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "train_output_shapes": [
+          [
+            15,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      }
+    ],
+    "preview_task_ids": [
+      "0934a4d8",
+      "135a2760",
+      "136b0064"
+    ],
+    "split": "evaluation",
+    "task_count": 120
+  },
+  "dependencies": [
+    {
+      "available": false,
+      "name": "torch"
+    },
+    {
+      "available": false,
+      "name": "transformers"
+    },
+    {
+      "available": false,
+      "name": "datasets"
+    },
+    {
+      "available": false,
+      "name": "peft"
+    },
+    {
+      "available": false,
+      "name": "unsloth"
+    }
+  ],
+  "host": {
+    "machine": "arm64",
+    "preferred_python_range_ok": false,
+    "python_executable": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+    "python_version": "3.14.0",
+    "supported_for_reference_solver": false,
+    "system": "Darwin"
+  },
+  "model": {
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "num_attention_heads": 32,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "path": "/Users/yaroslav/Documents/Kaggle/ARC_Prize_2026/data/models/qwen3_4b_grids15_sft139-transformers-bfloat16-v1",
+    "shard_count": 2,
+    "torch_dtype": "bfloat16",
+    "total_safetensors_bytes": 7267233496,
+    "total_safetensors_gb": 6.768,
+    "vocab_size": 16
+  },
+  "paths": {
+    "data_dir": {
+      "exists": true,
+      "label": "data_dir",
+      "ok": true,
+      "path": "/Users/yaroslav/Documents/Kaggle/ARC_Prize_2026/data/competition_data/arc-prize-2026-arc-agi-2"
+    },
+    "model_dir": {
+      "exists": true,
+      "label": "model_dir",
+      "ok": true,
+      "path": "/Users/yaroslav/Documents/Kaggle/ARC_Prize_2026/data/models/qwen3_4b_grids15_sft139-transformers-bfloat16-v1"
+    }
+  },
+  "readiness": {
+    "assets_ok": true,
+    "can_attempt_decode": false,
+    "dependencies_ok": false,
+    "gpu_ready": false,
+    "host_ok": false,
+    "recommended_next_step": "Use a Linux x86_64 environment with NVIDIA CUDA, such as Kaggle or a CUDA workstation."
+  },
+  "split": "evaluation"
+}

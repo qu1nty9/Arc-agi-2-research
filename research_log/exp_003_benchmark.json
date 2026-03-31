@@ -1,0 +1,270 @@
+{
+  "candidate": "submission_v1",
+  "reference": "rigid_v1",
+  "candidate_reports": [
+    {
+      "split": "training",
+      "overall": {
+        "tasks": 1000,
+        "outputs": 1076,
+        "solved_tasks": 11,
+        "solved_outputs": 15,
+        "task_accuracy": 0.011,
+        "output_accuracy": 0.013940520446096654
+      },
+      "families": {
+        "same_shape": {
+          "tasks": 680,
+          "outputs": 719,
+          "solved_tasks": 10,
+          "solved_outputs": 11,
+          "task_accuracy": 0.014705882352941176,
+          "output_accuracy": 0.015299026425591099
+        },
+        "shape_change": {
+          "tasks": 320,
+          "outputs": 357,
+          "solved_tasks": 1,
+          "solved_outputs": 4,
+          "task_accuracy": 0.003125,
+          "output_accuracy": 0.011204481792717087
+        },
+        "repeated_output": {
+          "tasks": 17,
+          "outputs": 28,
+          "solved_tasks": 0,
+          "solved_outputs": 4,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.14285714285714285
+        },
+        "single_test": {
+          "tasks": 931,
+          "outputs": 931,
+          "solved_tasks": 11,
+          "solved_outputs": 11,
+          "task_accuracy": 0.011815252416756176,
+          "output_accuracy": 0.011815252416756176
+        },
+        "multi_test": {
+          "tasks": 69,
+          "outputs": 145,
+          "solved_tasks": 0,
+          "solved_outputs": 4,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.027586206896551724
+        }
+      }
+    },
+    {
+      "split": "evaluation",
+      "overall": {
+        "tasks": 120,
+        "outputs": 172,
+        "solved_tasks": 0,
+        "solved_outputs": 0,
+        "task_accuracy": 0.0,
+        "output_accuracy": 0.0
+      },
+      "families": {
+        "same_shape": {
+          "tasks": 81,
+          "outputs": 117,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "shape_change": {
+          "tasks": 39,
+          "outputs": 55,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "repeated_output": {
+          "tasks": 0,
+          "outputs": 0,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "single_test": {
+          "tasks": 71,
+          "outputs": 71,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "multi_test": {
+          "tasks": 49,
+          "outputs": 101,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        }
+      }
+    }
+  ],
+  "reference_reports": [
+    {
+      "split": "training",
+      "overall": {
+        "tasks": 1000,
+        "outputs": 1076,
+        "solved_tasks": 10,
+        "solved_outputs": 10,
+        "task_accuracy": 0.01,
+        "output_accuracy": 0.00929368029739777
+      },
+      "families": {
+        "same_shape": {
+          "tasks": 680,
+          "outputs": 719,
+          "solved_tasks": 10,
+          "solved_outputs": 10,
+          "task_accuracy": 0.014705882352941176,
+          "output_accuracy": 0.013908205841446454
+        },
+        "shape_change": {
+          "tasks": 320,
+          "outputs": 357,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "repeated_output": {
+          "tasks": 17,
+          "outputs": 28,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "single_test": {
+          "tasks": 931,
+          "outputs": 931,
+          "solved_tasks": 10,
+          "solved_outputs": 10,
+          "task_accuracy": 0.010741138560687433,
+          "output_accuracy": 0.010741138560687433
+        },
+        "multi_test": {
+          "tasks": 69,
+          "outputs": 145,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        }
+      }
+    },
+    {
+      "split": "evaluation",
+      "overall": {
+        "tasks": 120,
+        "outputs": 172,
+        "solved_tasks": 0,
+        "solved_outputs": 0,
+        "task_accuracy": 0.0,
+        "output_accuracy": 0.0
+      },
+      "families": {
+        "same_shape": {
+          "tasks": 81,
+          "outputs": 117,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "shape_change": {
+          "tasks": 39,
+          "outputs": 55,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "repeated_output": {
+          "tasks": 0,
+          "outputs": 0,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "single_test": {
+          "tasks": 71,
+          "outputs": 71,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "multi_test": {
+          "tasks": 49,
+          "outputs": 101,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        }
+      }
+    }
+  ],
+  "submission_gate": {
+    "ready_to_submit": false,
+    "reasons": [
+      "No validation lift over the reference solver on the evaluation split."
+    ],
+    "comparisons": [
+      {
+        "split": "training",
+        "candidate": {
+          "tasks": 1000,
+          "outputs": 1076,
+          "solved_tasks": 11,
+          "solved_outputs": 15,
+          "task_accuracy": 0.011,
+          "output_accuracy": 0.013940520446096654
+        },
+        "reference": {
+          "tasks": 1000,
+          "outputs": 1076,
+          "solved_tasks": 10,
+          "solved_outputs": 10,
+          "task_accuracy": 0.01,
+          "output_accuracy": 0.00929368029739777
+        },
+        "task_accuracy_delta": 0.0009999999999999992,
+        "output_accuracy_delta": 0.004646840148698884
+      },
+      {
+        "split": "evaluation",
+        "candidate": {
+          "tasks": 120,
+          "outputs": 172,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "reference": {
+          "tasks": 120,
+          "outputs": 172,
+          "solved_tasks": 0,
+          "solved_outputs": 0,
+          "task_accuracy": 0.0,
+          "output_accuracy": 0.0
+        },
+        "task_accuracy_delta": 0.0,
+        "output_accuracy_delta": 0.0
+      }
+    ]
+  }
+}

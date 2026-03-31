@@ -1,0 +1,587 @@
+{
+  "top_k": 20,
+  "heuristic_portfolios": {
+    "training": [
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "object_attempt_v2",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "component_render_dsl",
+        "attempt_2": "object_attempt_v2",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "object_attempt_v2",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "relational_component_dsl",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "object_attempt_v2",
+        "attempt_2": "color_union_dsl",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "object_attempt_v2",
+        "attempt_2": "component_render_dsl",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "object_attempt_v2",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "relational_component_dsl",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 21,
+        "solved_outputs": 25
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "component_render_dsl",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "monochrome_hole_fill",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "monochrome_hole_fill",
+        "attempt_2": "object_attempt_v2",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "adaptive_fallback",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "color_union_dsl",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "component_render_dsl",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "monochrome_hole_fill",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt",
+        "attempt_2": "payload_marker_recolor",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt_v2",
+        "attempt_2": "adaptive_fallback",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      },
+      {
+        "attempt_1": "object_attempt_v2",
+        "attempt_2": "monochrome_hole_fill",
+        "solved_tasks": 20,
+        "solved_outputs": 24
+      }
+    ],
+    "evaluation": [
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "adaptive_fallback",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "color_union_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "component_render_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "monochrome_hole_fill",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "object_attempt_v2",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "payload_marker_recolor",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "relational_component_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "adaptive_fallback",
+        "attempt_2": "rigid_attempt",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "adaptive_fallback",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "color_union_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "component_render_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "monochrome_hole_fill",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "object_attempt",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "object_attempt_v2",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "payload_marker_recolor",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "relational_component_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "color_union_dsl",
+        "attempt_2": "rigid_attempt",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "component_render_dsl",
+        "attempt_2": "adaptive_fallback",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      },
+      {
+        "attempt_1": "component_render_dsl",
+        "attempt_2": "color_union_dsl",
+        "solved_tasks": 0,
+        "solved_outputs": 0
+      }
+    ]
+  },
+  "ambiguity": {
+    "component_render_dsl": [
+      {
+        "task_id": "1cf80156",
+        "candidate_rules": [
+          [
+            "bottommost",
+            "crop"
+          ],
+          [
+            "largest",
+            "crop"
+          ],
+          [
+            "largest_bbox",
+            "crop"
+          ],
+          [
+            "leftmost",
+            "crop"
+          ],
+          [
+            "max_color_mass_largest",
+            "crop"
+          ],
+          [
+            "min_color_mass_largest",
+            "crop"
+          ],
+          [
+            "only_interior",
+            "crop"
+          ],
+          [
+            "rightmost",
+            "crop"
+          ],
+          [
+            "smallest",
+            "crop"
+          ],
+          [
+            "smallest_bbox",
+            "crop"
+          ],
+          [
+            "topmost",
+            "crop"
+          ],
+          [
+            "unique_color_component",
+            "crop"
+          ]
+        ],
+        "solving_rules": [
+          [
+            "bottommost",
+            "crop"
+          ],
+          [
+            "largest",
+            "crop"
+          ],
+          [
+            "largest_bbox",
+            "crop"
+          ],
+          [
+            "leftmost",
+            "crop"
+          ],
+          [
+            "max_color_mass_largest",
+            "crop"
+          ],
+          [
+            "min_color_mass_largest",
+            "crop"
+          ],
+          [
+            "only_interior",
+            "crop"
+          ],
+          [
+            "rightmost",
+            "crop"
+          ],
+          [
+            "smallest",
+            "crop"
+          ],
+          [
+            "smallest_bbox",
+            "crop"
+          ],
+          [
+            "topmost",
+            "crop"
+          ],
+          [
+            "unique_color_component",
+            "crop"
+          ]
+        ]
+      },
+      {
+        "task_id": "1f85a75f",
+        "candidate_rules": [
+          [
+            "largest",
+            "crop"
+          ],
+          [
+            "largest_bbox",
+            "crop"
+          ],
+          [
+            "min_color_mass_largest",
+            "crop"
+          ],
+          [
+            "unique_color_component",
+            "crop"
+          ]
+        ],
+        "solving_rules": [
+          [
+            "largest",
+            "crop"
+          ],
+          [
+            "largest_bbox",
+            "crop"
+          ],
+          [
+            "min_color_mass_largest",
+            "crop"
+          ],
+          [
+            "unique_color_component",
+            "crop"
+          ]
+        ]
+      },
+      {
+        "task_id": "23b5c85d",
+        "candidate_rules": [
+          [
+            "min_color_mass_largest",
+            "crop"
+          ],
+          [
+            "min_color_mass_largest",
+            "fill_bbox"
+          ],
+          [
+            "smallest",
+            "crop"
+          ],
+          [
+            "smallest",
+            "fill_bbox"
+          ],
+          [
+            "smallest_bbox",
+            "crop"
+          ],
+          [
+            "smallest_bbox",
+            "fill_bbox"
+          ]
+        ],
+        "solving_rules": [
+          [
+            "min_color_mass_largest",
+            "crop"
+          ],
+          [
+            "min_color_mass_largest",
+            "fill_bbox"
+          ],
+          [
+            "smallest",
+            "crop"
+          ],
+          [
+            "smallest",
+            "fill_bbox"
+          ],
+          [
+            "smallest_bbox",
+            "crop"
+          ],
+          [
+            "smallest_bbox",
+            "fill_bbox"
+          ]
+        ]
+      },
+      {
+        "task_id": "be94b721",
+        "candidate_rules": [
+          [
+            "largest",
+            "crop"
+          ],
+          [
+            "max_color_mass_largest",
+            "crop"
+          ]
+        ],
+        "solving_rules": [
+          [
+            "largest",
+            "crop"
+          ],
+          [
+            "max_color_mass_largest",
+            "crop"
+          ]
+        ]
+      },
+      {
+        "task_id": "d9fac9be",
+        "candidate_rules": [
+          [
+            "smallest",
+            "crop"
+          ],
+          [
+            "smallest",
+            "fill_bbox"
+          ],
+          [
+            "smallest",
+            "outline_bbox"
+          ],
+          [
+            "smallest_bbox",
+            "crop"
+          ],
+          [
+            "smallest_bbox",
+            "fill_bbox"
+          ],
+          [
+            "smallest_bbox",
+            "outline_bbox"
+          ],
+          [
+            "topmost",
+            "crop"
+          ],
+          [
+            "topmost",
+            "fill_bbox"
+          ],
+          [
+            "topmost",
+            "outline_bbox"
+          ]
+        ],
+        "solving_rules": []
+      }
+    ],
+    "color_union_dsl": [
+      {
+        "task_id": "1cf80156",
+        "candidate_rules": [
+          [
+            "max_color",
+            "crop_union"
+          ],
+          [
+            "max_mass",
+            "crop_union"
+          ],
+          [
+            "min_color",
+            "crop_union"
+          ],
+          [
+            "min_mass",
+            "crop_union"
+          ],
+          [
+            "unique_color",
+            "crop_union"
+          ]
+        ],
+        "solving_rules": [
+          [
+            "max_color",
+            "crop_union"
+          ],
+          [
+            "max_mass",
+            "crop_union"
+          ],
+          [
+            "min_color",
+            "crop_union"
+          ],
+          [
+            "min_mass",
+            "crop_union"
+          ],
+          [
+            "unique_color",
+            "crop_union"
+          ]
+        ]
+      },
+      {
+        "task_id": "23b5c85d",
+        "candidate_rules": [
+          [
+            "min_mass",
+            "crop_union"
+          ],
+          [
+            "min_mass",
+            "fill_union_bbox"
+          ]
+        ],
+        "solving_rules": [
+          [
+            "min_mass",
+            "crop_union"
+          ],
+          [
+            "min_mass",
+            "fill_union_bbox"
+          ]
+        ]
+      }
+    ]
+  }
+}
